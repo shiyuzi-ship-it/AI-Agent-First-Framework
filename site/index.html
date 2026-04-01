@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="AI Agent First Framework is a system design paradigm where AI is the only execution subject and humans provide structured input."
+    />
+    <meta name="theme-color" content="#f5f1e8" />
+    <title>AI Agent First Framework</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="AI Agent First Framework">
+          <img
+            class="brand-mark"
+            src="./assets/logo-mark.svg"
+            alt="AI Agent First Framework mark"
+          />
+          <span class="brand-text">AI Agent First Framework</span>
+        </a>
+        <div class="topbar-actions">
+          <nav class="lang-switch" aria-label="Language selector">
+            <button type="button" data-lang-trigger="zh">中文</button>
+            <button type="button" data-lang-trigger="en">EN</button>
+            <button type="button" data-lang-trigger="ja">日本語</button>
+            <button type="button" data-lang-trigger="ko">한국어</button>
+          </nav>
+          <a
+            class="repo-link"
+            href="https://github.com/shiyuzi-ship-it/AI-Agent-First-Framework"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub
+          </a>
+        </div>
+      </header>
+
+      <main id="top" class="page-content">
+        <section class="hero reveal">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow" id="hero-kicker"></p>
+              <h1 id="hero-title"></h1>
+              <p class="hero-body" id="hero-body"></p>
+              <div class="hero-actions">
+                <a class="button button-primary" id="hero-primary" href="#principles"></a>
+                <a class="button" id="hero-secondary" href="#docs"></a>
+              </div>
+            </div>
+            <aside class="hero-side">
+              <img class="hero-logo" src="./assets/logo.svg" alt="AI Agent First Framework logo" />
+              <div class="manifesto" id="hero-manifesto"></div>
+            </aside>
+          </div>
+        </section>
+
+        <section id="principles" class="section reveal">
+          <div class="section-head">
+            <span class="section-index">01</span>
+            <div>
+              <p class="section-kicker" id="principles-kicker"></p>
+              <h2 id="principles-title"></h2>
+            </div>
+          </div>
+          <div class="ruled-list" id="principles-list"></div>
+        </section>
+
+        <section id="structure" class="section reveal">
+          <div class="section-head">
+            <span class="section-index">02</span>
+            <div>
+              <p class="section-kicker" id="structure-kicker"></p>
+              <h2 id="structure-title"></h2>
+            </div>
+          </div>
+          <div class="structure-layout">
+            <div class="path-column">
+              <p class="path-label" id="structure-main-label"></p>
+              <ol class="path-list" id="structure-main-path"></ol>
+            </div>
+            <div class="path-column alt">
+              <p class="path-label" id="structure-side-label"></p>
+              <ol class="path-list" id="structure-side-path"></ol>
+            </div>
+            <p class="structure-note" id="structure-note"></p>
+          </div>
+        </section>
+
+        <section id="modules" class="section reveal">
+          <div class="section-head">
+            <span class="section-index">03</span>
+            <div>
+              <p class="section-kicker" id="modules-kicker"></p>
+              <h2 id="modules-title"></h2>
+            </div>
+          </div>
+          <div class="module-grid" id="module-grid"></div>
+        </section>
+
+        <section id="mechanisms" class="section reveal">
+          <div class="section-head">
+            <span class="section-index">04</span>
+            <div>
+              <p class="section-kicker" id="mechanisms-kicker"></p>
+              <h2 id="mechanisms-title"></h2>
+            </div>
+          </div>
+          <div class="mechanism-list" id="mechanism-list"></div>
+        </section>
+
+        <section id="metrics" class="section reveal">
+          <div class="section-head">
+            <span class="section-index">05</span>
+            <div>
+              <p class="section-kicker" id="metrics-kicker"></p>
+              <h2 id="metrics-title"></h2>
+            </div>
+          </div>
+          <div class="metric-layout">
+            <div>
+              <p class="subhead" id="metrics-core-title"></p>
+              <ul class="plain-list" id="metrics-core"></ul>
+            </div>
+            <div>
+              <p class="subhead" id="metrics-goal-title"></p>
+              <pre class="formula" id="metrics-goal"></pre>
+            </div>
+            <div class="validation-block">
+              <p class="subhead" id="validation-title"></p>
+              <ul class="plain-list" id="validation-list"></ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="docs" class="section reveal">
+          <div class="section-head">
+            <span class="section-index">06</span>
+            <div>
+              <p class="section-kicker" id="docs-kicker"></p>
+              <h2 id="docs-title"></h2>
+            </div>
+          </div>
+          <div class="doc-links" id="doc-links"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p id="footer-note"></p>
+      </footer>
+    </div>
+
+    <script src="./assets/content.js"></script>
+    <script src="./assets/app.js"></script>
+  </body>
+</html>

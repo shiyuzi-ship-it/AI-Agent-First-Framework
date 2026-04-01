@@ -1,0 +1,8 @@
+<svg width="920" height="260" viewBox="0 0 920 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M167 42H58V93M58 127V178H167V42Z" stroke="#12110E" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="96" y="96" width="34" height="34" fill="#12110E"/>
+  <circle cx="30" cy="110" r="11" fill="#C73C2B"/>
+  <text x="238" y="102" fill="#12110E" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, Yu Gothic, Apple SD Gothic Neo, sans-serif" font-size="34" letter-spacing="0.28em">AI AGENT FIRST</text>
+  <text x="238" y="154" fill="#12110E" font-family="Avenir Next, Helvetica Neue, Hiragino Sans GB, Yu Gothic, Apple SD Gothic Neo, sans-serif" font-size="34" letter-spacing="0.28em">FRAMEWORK</text>
+  <line x1="238" y1="184.5" x2="860" y2="184.5" stroke="#12110E" stroke-opacity="0.2"/>
+</svg>
